@@ -1,0 +1,91 @@
+/* Seletor universal (*): Aplica estas regras a TODOS os elementos da página */
+* {
+    font-family:'Montserrat', sans-serif; /* Define a família da fonte padrão para 'Montserrat' */
+    margin:0; /* Remove todas as margens externas */
+    padding:0; /* Remove todas as margens internas (preenchimento) */
+    box-sizing: border-box; /* Faz com que o padding e a borda não aumentem a largura/altura final do elemento */
+}
+
+/* Estiliza o elemento <header> */
+header {
+    margin: 44px 0 144px 76px; /* Define as margens: 44px no topo, 0 na direita, 144px na base, 76px na esquerda */
+
+}
+
+/* Estiliza os elementos com a classe 'link-header' (os links do menu) */
+.link-header {
+    font-weight: 600; /* Define a "grossura" da fonte (semi-negrito) */
+    font-size: 24px; /* Define o tamanho da fonte */
+    line-height: 29px; /* Define a altura da linha do texto */
+    color: #989D9C; /* Define a cor do texto */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar o mouse */
+    margin-right: 23px; /* Adiciona uma margem de 23px à direita de cada link para espaçamento */
+}
+
+/* Estiliza o elemento com a classe 'button-header' (o botão "Logo") */
+.button-header{
+    background: #665AE1; /* Define a cor de fundo */
+    border-radius: 20.5px; /* Arredonda as bordas do botão */
+    width: 130px; /* Define a largura */
+    height: 41px; /* Define a altura */
+    border: none; /* Remove qualquer borda padrão */
+    font-weight: 600; /* Define a "grossura" da fonte */
+    font-size: 24px; /* Define o tamanho da fonte */
+    line-height: 29px; /* Define a altura da linha do texto */
+    color: #FFFFFF; /* Define a cor do texto (branco) */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar o mouse */
+}
+
+/* Estiliza o elemento com a classe 'img-logo' (a imagem da ilustração) */
+.img-logo {
+    width: 568px; /* Define a largura da imagem */
+    height: 500px; /* Define a altura da imagem */
+    margin-left: 12px; /* Adiciona uma margem à esquerda */
+    display: inline-block; /* Permite que outros elementos fiquem ao lado da imagem */
+} 
+
+/* Estiliza o elemento <section> que contém o texto */
+section{
+    display: inline-block; /* Permite que a seção fique ao lado de outro elemento (a imagem) */
+    margin-left: 86px; /* Adiciona uma margem à esquerda para espaçar do elemento ao lado */
+}
+
+/* Estiliza todos os elementos <h1> */
+h1 {
+    font-weight: 900; /* Define a fonte como extra-negrito */
+    font-size: 100px; /* Define o tamanho da fonte */
+    line-height: 122px; /* Define a altura da linha */
+    color: #515151; /* Define a cor do texto */
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 71px;
+    color: #515151;
+}
+
+/* Estiliza todos os elementos <p> (parágrafos) */
+p {
+    font-weight: 400; /* Define a "grossura" da fonte (normal) */
+    font-size: 24px; /* Define o tamanho da fonte */
+    line-height: 29px; /* Define a altura da linha */
+    color: #848484; /* Define a cor do texto */
+    width: 515px; /* Define uma largura máxima para o parágrafo, fazendo o texto quebrar a linha */
+    margin-top: 32px; /* Adiciona uma margem no topo */
+    margin-bottom: 15px; /* Adiciona uma margem na base */
+}
+
+/* Estiliza o elemento com a classe 'button-explore' */
+.button-explore {
+    background: #ADFF00; /* Define a cor de fundo */
+    border-radius: 30px; /* Arredonda as bordas */
+    width: 239px; /* Define a largura */
+    height: 64px; /* Define a altura */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar o mouse */
+    font-weight: 700; /* Define a "grossura" da fonte (negrito) */
+    font-size: 28px; /* Define o tamanho da fonte */
+    line-height: 34px; /* Define a altura da linha */
+    color: #000000; /* Define a cor do texto (preto) */
+}
